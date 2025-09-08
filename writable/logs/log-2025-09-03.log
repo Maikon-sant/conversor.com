@@ -1,0 +1,13 @@
+CRITICAL - 2025-09-03 00:11:07 --> ErrorException: Maximum execution time of 120 seconds exceeded
+[Method: POST, Route: uploadImagemInicial]
+in APPPATH\Controllers\ProcessamentoImg.php on line 49.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-09-03 00:20:43 --> ParseError: syntax error, unexpected token "\", expecting ";"
+[Method: POST, Route: uploadImagemInicial]
+in APPPATH\Controllers\ProcessamentoImg.php(114) : eval()'d code on line 1.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ProcessamentoImg->processarImagem()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProcessamentoImg))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
